@@ -32,8 +32,8 @@ pnpm install
 pnpm run lint
 pnpm run test
 pnpm run build
-pnpm run dev
 ```
+- `pnpm run dev` runs the CLI (`tsx bin/quota-axi.ts`) and can read live credentials, refresh them and call provider APIs. Do not use it as a check: `AGENTS.md` (Development section) says provider validation must use synthetic credential stores and mocks only.
 - CI workflows: ci.yml, guard-generated-files.yml, no-mistakes-required.yml, release-please.yml.
 
 ## Do not repeat
@@ -46,4 +46,4 @@ pnpm run dev
 ## Pointers
 - Status owner: unknown.
 - Other state files present: `CHANGELOG.md`, `AGENTS.md`, `CLAUDE.md`.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path to harness-library>/tools/hl-handoff-audit.py --check --repo <path to this checkout>`.
